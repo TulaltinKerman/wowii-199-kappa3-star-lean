@@ -1,0 +1,14 @@
+WOWII 199 (upstream definitions reused from the κ=2 formalization)
+
+Wow/Upstream.lean includes excerpts from google-deepmind/formal-conjectures.
+Copyright 2025 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Source revision 3bc39c3ca064f803f3c959ece04039846e6b3b33
+FormalConjecturesForMathlib/Combinatorics/SimpleGraph/LargestInducedTree.lean
+FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean
+
+The excerpts are combined in one file. The module and visibility directives
+were adapted, and unrelated declarations, imports and comments omitted.
+The two numerical definitions retain their original bodies. All included
+upstream proofs are checked from source as part of the build.
